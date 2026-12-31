@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="LensDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/lens_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"split"
+name_key = "LENS_SPLIT_NAME"
+description_key = "LENS_SPLIT_DESC"
+help_key = "LENS_SPLIT_HELP"
+effect_kind = 2
+value = 0.5
+split_colors = Array[int]([0, 1, 2])
+unlock_kind = 2
+unlock_id = &"ursa_major"

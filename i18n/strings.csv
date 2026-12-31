@@ -1,0 +1,105 @@
+keys,ko,en,_where
+UI_TITLE,별을 품은 섬,Starglass Isles,게임 제목·창 제목
+UI_LANGUAGE,English,한국어,하단 바 언어 버튼(누르면 바뀔 언어)
+UI_MAX_LEVEL,최고 단계,Max level,구매 버튼
+UI_SAVE_FAILED,저장하지 못했어요,Couldn't save,저장 오류 안내
+UI_ON_TOP_ON,항상 위 켬,On top: On,하단 바
+UI_ON_TOP_OFF,항상 위 끔,On top: Off,하단 바
+UI_ON_TOP_SHORT,항상 위,On top,하단 바(좁을 때. 켬·끔은 버튼 색으로 보임)
+UI_SIZE_SMALL,크기 작게,Size: Small,하단 바
+UI_SIZE_MEDIUM,크기 보통,Size: Medium,하단 바
+UI_SIZE_LARGE,크기 크게,Size: Large,하단 바
+UI_SIZE_SMALL_SHORT,작게,Small,하단 바(좁을 때)
+UI_SIZE_MEDIUM_SHORT,보통,Medium,하단 바(좁을 때)
+UI_SIZE_LARGE_SHORT,크게,Large,하단 바(좁을 때)
+UI_MODE_WINDOW,창으로,Window,하단 바
+UI_MODE_STRIP,띠로,Strip,하단 바
+UI_QUIT,종료,Quit,하단 바
+UI_MUTE,음소거,Mute,하단 바 음소거 버튼(켜지면 눌린 모양)
+UI_STARLIGHT,별빛 {n},Starlight {n},하단 바 별빛
+UI_RATE,예상 {n}/분,Est. {n}/min,하단 바 예상 수확
+UI_RATE_SHORT,{n}/분,{n}/min,하단 바 예상 수확(좁을 때)
+UI_LENS,렌즈,Lenses,하단 바 버튼
+UI_UPGRADE,업그레이드,Upgrades,하단 바 버튼·업그레이드 패널 제목
+UI_LIGHT,밝히기,Light up,섬 옆 버튼
+UI_ISLAND_COST,{have} / {need},{have} / {need},섬 위 점등 비용
+UI_LENS_TITLE,렌즈 배치,Lens layout,렌즈 패널 제목
+UI_LENS_HINT,왼쪽 칸부터 차례로 지나가요,Light passes from left to right,렌즈 패널 안내
+UI_LENS_SLOT,{n} {name},{n} {name},렌즈 칸 이름
+UI_LENS_EMPTY,{n} 빈 칸,{n} Empty,렌즈 칸이 비었을 때
+UI_LENS_OWNED,가진 렌즈,Your lenses,렌즈 패널 목록 제목
+UI_LENS_TIP,"끌어다 놓거나, 렌즈를 누른 뒤 칸을 눌러요","Drag a lens, or click it and then a slot",렌즈 패널 사용법
+UI_BUY,구매 {cost},Buy {cost},업그레이드 구매 버튼
+UI_LEVEL,{n}/{max}단계,Lv {n}/{max},업그레이드 단계 표시
+UI_NEWGAME_TITLE,저장 파일을 읽지 못했어요,Couldn't read your save file,새로 시작 안내 제목
+UI_NEWGAME_BODY,새로 시작할까요? 이전 파일은 따로 보관해 둘게요.,Start a new game? Your old file will be kept safe.,새로 시작 안내 본문
+UI_LOCKED_BODY,다른 프로그램이 저장 파일을 쓰고 있어요. 잠시 뒤 다시 켜 주세요.,Another program is using your save. Please try again shortly.,저장 파일이 잠겨 있을 때 안내 본문(버튼은 종료)
+UI_NEWGAME_BUTTON,새로 시작,New game,새로 시작 버튼
+LENS_GATHER_NAME,집광,Gather,렌즈 이름
+LENS_GATHER_DESC,별빛 +2,Starlight +2,렌즈 설명
+LENS_GATHER_HELP,지나가는 빛마다 값을 2 더해요,Adds 2 to each light,렌즈에 커서를 올리면 보이는 설명
+LENS_AMPLIFY_NAME,증폭,Amplify,렌즈 이름
+LENS_AMPLIFY_DESC,별빛 2배,Starlight x2,렌즈 설명
+LENS_AMPLIFY_HELP,지나가는 빛의 값을 2배로 키워요,Doubles each light,렌즈에 커서를 올리면 보이는 설명
+LENS_SPLIT_NAME,분광,Split,렌즈 이름
+LENS_SPLIT_DESC,세 색으로 분리,Into three colors,렌즈 설명
+LENS_SPLIT_HELP,빛 하나를 세 색으로 나눠요. 색마다 절반 값이에요,"Splits a light into three colors, each at half value",렌즈에 커서를 올리면 보이는 설명
+LENS_FILTER_BLUE_NAME,청색 필터,Blue filter,렌즈 이름
+LENS_FILTER_BLUE_DESC,"청색 3배, 나머지 절반","Blue x3, rest half",렌즈 설명
+LENS_FILTER_BLUE_HELP,"청색은 3배, 다른 색은 절반이 돼요","Blue x3, other colors half",렌즈에 커서를 올리면 보이는 설명
+UPGRADE_ROTATION_NAME,회전 속도,Rotation speed,업그레이드 이름
+UPGRADE_ROTATION_DESC,생성 간격 10% 감소,Starlight appears 10% faster,업그레이드 설명
+UPGRADE_DENSITY_NAME,별빛 밀도,Starlight density,업그레이드 이름
+UPGRADE_DENSITY_DESC,기본값 +1,Base value +1,업그레이드 설명
+UPGRADE_POLISH_NAME,렌즈 연마,Lens polish,업그레이드 이름
+UPGRADE_POLISH_DESC,새 렌즈 해금,Unlocks a new lens,업그레이드 설명
+UPGRADE_NET_NAME,수확 그물,Harvest net,업그레이드 이름
+UPGRADE_NET_DESC,도착하는 별빛 +50%,Arriving starlight +50%,업그레이드 설명
+ISLAND_URSA_MAJOR_NAME,큰곰자리,Ursa Major,섬 이름
+UI_SEASON_SPRING_NAME,봄,Spring,계절 이름
+ISLAND_BOOTES_NAME,목동자리,Boötes,섬 이름
+ISLAND_VIRGO_NAME,처녀자리,Virgo,섬 이름
+UI_RETURN_TITLE,모인 별빛,Gathered starlight,꺼두었거나 잠든 뒤 안내 제목
+UI_RETURN_BODY,쉬는 동안 별빛 {n}개가 모였어요,{n} starlight gathered while you were away,모인 별빛 본문
+UI_RETURN_CAPPED,다음 섬을 밝힐 만큼 모였어요,Enough to light the next island,모인 별빛 한도 안내
+UI_RETURN_BUTTON,확인,OK,모인 별빛 닫기 버튼
+UI_GOAL_LEFT,{name}까지 {n},{n} to {name},하단 바 다음 목표
+UI_GOAL_READY,"{name}, {now}","{name}, {now}",하단 바 다음 목표(살 수 있음)
+UI_GOAL_NOW,지금 할 수 있음,ready now,하단 바 다음 목표(살 수 있음)
+UI_QUEST_URSA_MAJOR,분광 렌즈를 끼우고 청색 별빛 모으기,Gather blue starlight with the Split lens,큰곰자리 의뢰 조건
+UI_QUEST_BOOTES,렌즈 2개만 끼우고 별빛 모으기,Gather starlight with exactly 2 lenses,목동자리 의뢰 조건
+UI_QUEST_VIRGO,한 갈래의 빛을 목표 이상으로 만들기 (은색 제외),Make one beam reach the goal (not silver),처녀자리 의뢰 조건
+UI_QUEST_INACTIVE,지금은 안 모여요,Not gathering now,섬 칸 안내(렌즈가 조건에 안 맞을 때)
+UI_QUEST_PROGRESS,{have} / {need},{have} / {need},섬 칸 모으는 의뢰 진행
+UI_QUEST_STRONGEST,가장 센 빛 {have} / {need},Strongest beam {have} / {need},섬 칸 처녀자리 진행
+UI_QUEST_DONE,의뢰 완료,Request complete,섬 칸 끝난 의뢰
+UI_QUEST_LOCKED,섬을 밝히면 시작해요,Starts when the island is lit,섬 칸 어두운 섬
+UI_QUEST_REWARD,보상: 별빛 {n},Reward: {n} starlight,섬 칸 보상
+UI_QUEST_REWARD_SPICA,보상: 스피카 등불,Reward: Spica lamp,섬 칸 처녀자리 보상
+UI_SPICA_ON,스피카 등불 켬,Spica lamp: On,섬 칸 버튼
+UI_SPICA_OFF,스피카 등불 끔,Spica lamp: Off,섬 칸 버튼
+UI_QUEST_MARK_NEW,의뢰,Request,섬 위 표시(안 본 새 의뢰)
+UI_QUEST_MARK_DONE,완료,Done,섬 위 표시(안 본 완료)
+UI_LENS_QUEST,{name}: {condition} · {state},{name}: {condition} · {state},렌즈 패널 의뢰 한 줄
+UI_ATLAS,항해도,Atlas,하단 바 버튼
+UI_ATLAS_TITLE,별자리 항해도,Star Atlas,항해도 제목
+UI_ATLAS_QUEST,의뢰: {condition},Request: {condition},항해도 의뢰 조건
+UI_ATLAS_CLOSE,닫기,Close,항해도 닫기 버튼
+UI_ATLAS_DONE,완성,Complete,항해도 상태
+UI_ATLAS_RESTORING,복원 중,Restoring,항해도 상태
+UI_ATLAS_LOCKED,잠김,Locked,항해도 상태·어두운 섬의 이야기
+UI_SEASON_SUMMER_NAME,여름,Summer,계절 이름
+UI_SEASON_AUTUMN_NAME,가을,Autumn,계절 이름
+UI_SEASON_WINTER_NAME,겨울,Winter,계절 이름
+UI_VOYAGE,항해,Voyage,하단 바 버튼
+UI_VOYAGE_BOX,상자,Box,하단 바 버튼(상자가 있을 때)
+UI_VOYAGE_TITLE,집중 항해,Focus voyage,항해 칸 제목
+UI_VOYAGE_DESC,다녀오면 저절로 모인 별빛의 절반을 상자로 더 드려요,Finish to get a box: +50% of starlight that arrives by itself,항해 칸 설명
+UI_VOYAGE_MINUTES,{n}분,{n} min,시간 고르기 버튼·집중 시간
+UI_VOYAGE_HOURS,{h}시간 {m}분,{h} h {m} min,집중 시간(60분 이상)
+UI_VOYAGE_TODAY,오늘 {today} · 누적 {total},Today {today} · Total {total},항해 칸 집중 시간
+UI_VOYAGE_CANCEL,그만두기,Stop voyage,항해 중 버튼
+UI_VOYAGE_CONFIRM,그만둘까요?,Really stop?,한 번 누른 뒤 버튼
+UI_VOYAGE_CONFIRM_HINT,"벌칙은 없고, 상자만 없어요","No penalty, just no box",한 번 누른 뒤 안내
+UI_VOYAGE_BOX_BODY,상자에 별빛 {n}개가 담겼어요,The box holds {n} starlight,상자 안내
+UI_VOYAGE_CLAIM,받기,Claim,상자 받기 버튼

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="LensDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/lens_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"filter_blue"
+name_key = "LENS_FILTER_BLUE_NAME"
+description_key = "LENS_FILTER_BLUE_DESC"
+help_key = "LENS_FILTER_BLUE_HELP"
+effect_kind = 3
+value = 3.0
+secondary_value = 0.5
+target_color = 0
+unlock_kind = 1
+unlock_id = &"polish"
+unlock_level = 2

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="IslandDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/island_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"bootes"
+season_id = &"spring"
+name_key = "ISLAND_BOOTES_NAME"
+light_cost = 18000.0
+quest_kind = 1
+quest_target = 75000.0
+quest_reward = 50000.0
+quest_condition_key = "UI_QUEST_BOOTES"
+unlock_lens_ids = Array[StringName]([])
+star_points = PackedVector2Array(0.73, 0.43, 0.5, 0.56, 0.3, 0.7, 0.21, 0.3, 0.32, 0.05, 0.47, 0.3, 0.79, 0.17, 0.77, 0.95)
+chart_points = PackedVector2Array(0.565, 0.74, 0.491, 0.849, 0.426, 0.95, 0.371, 0.867, 0.399, 0.765, 0.466, 0.786, 0.575, 0.647, 0.607, 0.866)
+star_edges = Array[Vector2i]([Vector2i(0, 1), Vector2i(1, 2), Vector2i(2, 3), Vector2i(3, 4), Vector2i(4, 5), Vector2i(0, 6), Vector2i(0, 7)])
+star_finale_edges = Array[Vector2i]([Vector2i(5, 0)])

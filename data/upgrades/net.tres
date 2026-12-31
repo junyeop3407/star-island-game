@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="UpgradeDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/upgrade_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"net"
+name_key = "UPGRADE_NET_NAME"
+description_key = "UPGRADE_NET_DESC"
+effect_kind = 3
+base_cost = 20000.0
+cost_growth = 1.6
+max_level = 5
+value_per_level = 0.5

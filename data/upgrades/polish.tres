@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="UpgradeDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/upgrade_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"polish"
+name_key = "UPGRADE_POLISH_NAME"
+description_key = "UPGRADE_POLISH_DESC"
+effect_kind = 2
+base_cost = 35.0
+cost_growth = 1.6
+max_level = 2
+value_per_level = 0.0
+unlocks_by_level = Array[StringName]([&"amplify", &"filter_blue"])

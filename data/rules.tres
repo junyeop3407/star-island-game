@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="GameRules" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/game_rules.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+base_spawn_interval_ms = 2000
+packet_travel_ms = 800
+min_spawn_interval_ms = 100
+base_light_value = 1.0
+regular_color_weights = PackedFloat32Array(1, 1, 1)
+rare_probability = 0.01
+rare_multiplier = 10.0
+manual_multiplier = 2.0
+initial_lens_ids = Array[StringName]([&"gather"])

@@ -1,0 +1,51 @@
+; Engine configuration file.
+config_version=5
+
+[application]
+
+config/name="별을 품은 섬"
+config/features=PackedStringArray("4.8", "GL Compatibility")
+config/use_custom_user_dir=true
+config/custom_user_dir_name="StarIsland"
+config/auto_accept_quit=false
+config/windows_native_icon="res://assets/icon/star_island.ico"
+run/main_scene="res://scenes/main.tscn"
+run/max_fps=30
+boot_splash/bg_color=Color(0, 0, 0, 0)
+boot_splash/show_image=false
+
+[autoload]
+
+ContentDB="*res://scripts/autoload/content_db.gd"
+GameState="*res://scripts/autoload/game_state.gd"
+SaveService="*res://scripts/autoload/save_service.gd"
+WindowManager="*res://scripts/autoload/window_manager.gd"
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=120
+window/size/mode=0
+window/size/resizable=false
+window/size/borderless=true
+window/size/always_on_top=true
+window/size/transparent=true
+window/size/no_focus=false
+window/size/enable_toggle_fullscreen_shortcut=false
+window/energy_saving/keep_screen_on=false
+window/stretch/mode="disabled"
+window/stretch/scale=1.0
+window/dpi/allow_hidpi=true
+window/subwindows/embed_subwindows=true
+window/per_pixel_transparency/allowed=true
+
+[internationalization]
+
+locale/fallback="en"
+locale/translations=PackedStringArray("res://i18n/strings.ko.translation", "res://i18n/strings.en.translation")
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+viewport/transparent_background=true

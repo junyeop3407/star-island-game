@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="GameCatalog" load_steps=19 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/game_catalog.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/data/lens_def.gd" id="2"]
+[ext_resource type="Script" path="res://scripts/data/upgrade_def.gd" id="3"]
+[ext_resource type="Script" path="res://scripts/data/island_def.gd" id="4"]
+[ext_resource type="Script" path="res://scripts/data/season_def.gd" id="5"]
+[ext_resource type="Resource" path="res://data/rules.tres" id="6"]
+[ext_resource type="Resource" path="res://data/lenses/gather.tres" id="7"]
+[ext_resource type="Resource" path="res://data/lenses/amplify.tres" id="8"]
+[ext_resource type="Resource" path="res://data/lenses/split.tres" id="9"]
+[ext_resource type="Resource" path="res://data/lenses/filter_blue.tres" id="10"]
+[ext_resource type="Resource" path="res://data/upgrades/rotation.tres" id="11"]
+[ext_resource type="Resource" path="res://data/upgrades/density.tres" id="12"]
+[ext_resource type="Resource" path="res://data/upgrades/polish.tres" id="13"]
+[ext_resource type="Resource" path="res://data/islands/ursa_major.tres" id="14"]
+[ext_resource type="Resource" path="res://data/seasons/spring.tres" id="15"]
+[ext_resource type="Resource" path="res://data/islands/bootes.tres" id="16"]
+[ext_resource type="Resource" path="res://data/islands/virgo.tres" id="17"]
+[ext_resource type="Resource" path="res://data/upgrades/net.tres" id="18"]
+
+[resource]
+script = ExtResource("1")
+rules = ExtResource("6")
+lenses = Array[ExtResource("2")]([ExtResource("7"), ExtResource("8"), ExtResource("9"), ExtResource("10")])
+upgrades = Array[ExtResource("3")]([ExtResource("11"), ExtResource("12"), ExtResource("13"), ExtResource("18")])
+islands = Array[ExtResource("4")]([ExtResource("14"), ExtResource("16"), ExtResource("17")])
+seasons = Array[ExtResource("5")]([ExtResource("15")])

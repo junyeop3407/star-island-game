@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="IslandDef" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/island_def.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"virgo"
+season_id = &"spring"
+name_key = "ISLAND_VIRGO_NAME"
+light_cost = 880000.0
+quest_kind = 2
+quest_target = 130.0
+quest_reward = 0.0
+quest_condition_key = "UI_QUEST_VIRGO"
+unlock_lens_ids = Array[StringName]([])
+star_points = PackedVector2Array(0.47, 0.95, 0.49, 0.69, 0.56, 0.44, 0.49, 0.31, 0.44, 0.05, 0.63, 0.34, 0.71, 0.15, 0.39, 0.59, 0.29, 0.6)
+chart_points = PackedVector2Array(0.838, 0.515, 0.785, 0.439, 0.746, 0.3, 0.704, 0.373, 0.639, 0.409, 0.736, 0.193, 0.708, 0.05, 0.741, 0.562, 0.72, 0.694)
+star_edges = Array[Vector2i]([Vector2i(0, 1), Vector2i(1, 2), Vector2i(2, 3), Vector2i(3, 4), Vector2i(2, 5), Vector2i(5, 6), Vector2i(2, 7)])
+star_finale_edges = Array[Vector2i]([Vector2i(7, 8)])
